@@ -1,0 +1,2 @@
+# Ajax Structure
+Ajax Structure
